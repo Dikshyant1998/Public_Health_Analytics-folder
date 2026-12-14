@@ -1,0 +1,14 @@
+{
+    "logistic_regression_threshold": 0.2,
+    "random_forest_threshold": 0.2,
+    "features": [
+        "CVDSTRK3",
+        "CVDINFR4",
+        "_BMI5",
+        "_AGEG5YR",
+        "GENHLTH",
+        "_SMOKER3"
+    ],
+    "target": "Diabetes_Target",
+    "dataset": "BRFSS 2015"
+}

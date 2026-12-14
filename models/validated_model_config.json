@@ -1,0 +1,19 @@
+{
+    "model_name": "Random Forest",
+    "threshold": 0.2,
+    "features": [
+        "CVDSTRK3",
+        "CVDINFR4",
+        "_BMI5",
+        "_AGEG5YR",
+        "GENHLTH",
+        "_SMOKER3"
+    ],
+    "dataset": "BRFSS 2015",
+    "selection_metric": "Validation F1-score",
+    "test_accuracy": 0.7914,
+    "test_precision": 0.3419,
+    "test_recall": 0.6103,
+    "test_f1": 0.4382,
+    "test_roc_auc": 0.8102
+}
